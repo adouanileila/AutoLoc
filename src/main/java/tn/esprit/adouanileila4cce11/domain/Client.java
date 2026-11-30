@@ -29,6 +29,8 @@ public class Client {
     private String telephone;
 
     private String numPermis;
+    @Enumerated(EnumType.STRING)
+    private TypeClient type;
 
     private LocalDate dateInscription;
 
